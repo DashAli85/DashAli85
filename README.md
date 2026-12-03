@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35779095/README.md)
+[README (8).md](https://github.com/user-attachments/files/35779237/README.8.md)
 <!-- ==================== HEADER ==================== -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:8b0000,100:ff1e3c&height=220&section=header&text=DashAli&fontSize=80&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20%E2%80%A2%20Security%20%E2%80%A2%20Game%20Servers%20%E2%80%A2%20Networks&descAlignY=60&descSize=18" width="100%"/>
@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://sevenmta.ir"><img src="https://img.shields.io/badge/sevenmta.ir-0d1117?style=for-the-badge&logo=googlechrome&logoColor=ff1e3c" /></a>
-  <a href="mailto:alireeza.mosavii@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ff1e3c" /></a>
+  <a href="mailto:alirezakingalirezaking70@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ff1e3c" /></a>
   <img src="https://komarev.com/ghpvc/?username=DashAli85&style=for-the-badge&color=ff1e3c&label=PROFILE+VIEWS" />
 </p>
 
@@ -133,20 +133,11 @@ end
 ## 📊 Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DashAli85&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=ff1e3c&icon_color=ff1e3c&text_color=c9d1d9" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DashAli85&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff1e3c&text_color=c9d1d9" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=DashAli85&hide_border=true&background=0d1117&ring=ff1e3c&fire=ff1e3c&currStreakLabel=ff1e3c&sideLabels=ff1e3c&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DashAli85&bg_color=0d1117&color=ff1e3c&line=ff1e3c&point=ffffff&area=true&area_color=8b0000&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=DashAli85&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1" />
+  <img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DashAli85&theme=github_dark" />
 </p>
 
 ---
