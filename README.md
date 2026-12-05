@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://sevenmta.ir"><img src="https://img.shields.io/badge/sevenmta.ir-0d1117?style=for-the-badge&logo=googlechrome&logoColor=ff1e3c" /></a>
-  <a href="mailto:alirezakingalirezaking70@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ff1e3c" /></a>
+  <a href="mailto:alireeza.mosavii@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ff1e3c" /></a>
   <img src="https://komarev.com/ghpvc/?username=DashAli85&style=for-the-badge&color=ff1e3c&label=PROFILE+VIEWS" />
 </p>
 
